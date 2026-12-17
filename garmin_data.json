@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-15",
-  "updated_at": "2026-12-16",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-17",
   "sleep": {
-    "total_hours": 5.6,
-    "deep_min": 79,
-    "rem_min": 35,
-    "light_min": 220,
-    "awake_min": 0,
-    "body_battery_change": 24,
-    "resting_hr": 57,
-    "avg_overnight_hrv": 43.0,
-    "sleep_score": 60
+    "total_hours": 9.2,
+    "deep_min": 29,
+    "rem_min": 149,
+    "light_min": 377,
+    "awake_min": 5,
+    "body_battery_change": 57,
+    "resting_hr": 47,
+    "avg_overnight_hrv": 60.0,
+    "sleep_score": 82
   },
   "hrv": {
-    "weekly_avg": 48,
-    "last_night_avg": 43,
-    "last_night_5min_high": 59,
+    "weekly_avg": 49,
+    "last_night_avg": 60,
+    "last_night_5min_high": 119,
     "baseline_low": 54,
     "baseline_high": 73,
     "status": "LOW",
-    "feedback": "HRV_LOW_1"
+    "feedback": "HRV_LOW_3"
   },
   "strength": [
     {
@@ -53,9 +53,34 @@
       "calories": 132.0
     }
   ],
-  "vo2max": 49.0,
+  "vo2max": 48.0,
   "body_battery_current": null,
   "garmin_runs": [
+    {
+      "date": "2026-12-16",
+      "name": "County Dublin Running",
+      "distance_km": 9.2,
+      "duration_min": 61.2,
+      "avg_hr": 148.0,
+      "max_hr": 184.0,
+      "calories": 555.0,
+      "steps": 11080,
+      "cadence_spm": 181,
+      "stride_length_cm": 82.42999877929688,
+      "vertical_oscillation_cm": 7.440000152587891,
+      "vertical_ratio_pct": 9.0,
+      "ground_contact_ms": 254,
+      "avg_power_w": 204.0,
+      "normalized_power_w": 208.0,
+      "aerobic_te": 4.300000190734863,
+      "anaerobic_te": 1.7000000476837158,
+      "te_label": "TEMPO",
+      "training_load": 178.65357971191406,
+      "stamina_start_pct": 100.0,
+      "stamina_end_pct": 65.0,
+      "body_battery_change": -19,
+      "vigorous_min": 61
+    },
     {
       "date": "2026-12-14",
       "name": "County Dublin Running",
@@ -280,31 +305,6 @@
       "stamina_end_pct": 75.0,
       "body_battery_change": -12,
       "vigorous_min": 57
-    },
-    {
-      "date": "2026-10-16",
-      "name": "County Dublin Running",
-      "distance_km": 3.72,
-      "duration_min": 26.7,
-      "avg_hr": 142.0,
-      "max_hr": 162.0,
-      "calories": 233.0,
-      "steps": 4556,
-      "cadence_spm": 170,
-      "stride_length_cm": 80.72999877929688,
-      "vertical_oscillation_cm": 7.7,
-      "vertical_ratio_pct": 9.6,
-      "ground_contact_ms": 266,
-      "avg_power_w": 194.0,
-      "normalized_power_w": 198.0,
-      "aerobic_te": 3.0999999046325684,
-      "anaerobic_te": 0.30000001192092896,
-      "te_label": "AEROBIC_BASE",
-      "training_load": 77.56597900390625,
-      "stamina_start_pct": 76.0,
-      "stamina_end_pct": 62.0,
-      "body_battery_change": -8,
-      "vigorous_min": 33
     }
   ]
 }
