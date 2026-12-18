@@ -1454,5 +1454,14 @@
     "nutrition_notes": null,
     "hrv": 60,
     "sleep_hours": 9.2
+  },
+  {
+    "date": "2026-12-18",
+    "cycle_day": 40,
+    "cycle_phase": "黄体期",
+    "is_period_start": false,
+    "nutrition_notes": null,
+    "hrv": null,
+    "sleep_hours": null
   }
 ]

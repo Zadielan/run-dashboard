@@ -1,23 +1,13 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-17",
-  "sleep": {
-    "total_hours": 9.2,
-    "deep_min": 29,
-    "rem_min": 149,
-    "light_min": 377,
-    "awake_min": 5,
-    "body_battery_change": 57,
-    "resting_hr": 47,
-    "avg_overnight_hrv": 60.0,
-    "sleep_score": 82
-  },
+  "date": "2026-12-17",
+  "updated_at": "2026-12-18",
+  "sleep": null,
   "hrv": {
     "weekly_avg": 49,
-    "last_night_avg": 60,
-    "last_night_5min_high": 119,
+    "last_night_avg": null,
+    "last_night_5min_high": null,
     "baseline_low": 54,
-    "baseline_high": 73,
+    "baseline_high": 72,
     "status": "LOW",
     "feedback": "HRV_LOW_3"
   },
