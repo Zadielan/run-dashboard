@@ -1,27 +1,23 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "2026-12-22",
-  "sleep": {
-    "total_hours": 3.2,
-    "deep_min": 76,
-    "rem_min": 22,
-    "light_min": 96,
-    "awake_min": 1,
-    "body_battery_change": 18,
-    "resting_hr": 47,
-    "avg_overnight_hrv": 67.0,
-    "sleep_score": 44
-  },
+  "date": "2026-12-22",
+  "updated_at": "2026-12-23",
+  "sleep": null,
   "hrv": {
-    "weekly_avg": 61,
-    "last_night_avg": 67,
-    "last_night_5min_high": 95,
+    "weekly_avg": 60,
+    "last_night_avg": 59,
+    "last_night_5min_high": 84,
     "baseline_low": 52,
     "baseline_high": 71,
     "status": "BALANCED",
     "feedback": "HRV_BALANCED_5"
   },
   "strength": [
+    {
+      "date": "2026-12-22",
+      "name": "Strength",
+      "duration_min": 61,
+      "calories": 121.0
+    },
     {
       "date": "2026-12-13",
       "name": "Strength",
@@ -45,12 +41,6 @@
       "name": "Strength",
       "duration_min": 71,
       "calories": 174.0
-    },
-    {
-      "date": "2026-08-17",
-      "name": "Strength",
-      "duration_min": 50,
-      "calories": 132.0
     }
   ],
   "vo2max": 48.0,
