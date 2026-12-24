@@ -1,16 +1,8 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "2026-12-23",
+  "date": "2026-12-23",
+  "updated_at": "2026-12-24",
   "sleep": null,
-  "hrv": {
-    "weekly_avg": 60,
-    "last_night_avg": 59,
-    "last_night_5min_high": 84,
-    "baseline_low": 52,
-    "baseline_high": 71,
-    "status": "BALANCED",
-    "feedback": "HRV_BALANCED_5"
-  },
+  "hrv": null,
   "strength": [
     {
       "date": "2026-12-22",
