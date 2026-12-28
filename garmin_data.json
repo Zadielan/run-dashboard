@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-26",
-  "updated_at": "2026-12-27",
+  "date": "2026-12-27",
+  "updated_at": "2026-12-28",
   "sleep": {
-    "total_hours": 7.8,
-    "deep_min": 142,
-    "rem_min": 45,
-    "light_min": 280,
-    "awake_min": 17,
-    "body_battery_change": 40,
-    "resting_hr": 53,
-    "avg_overnight_hrv": 58.0,
-    "sleep_score": 75
+    "total_hours": 3.9,
+    "deep_min": 77,
+    "rem_min": 16,
+    "light_min": 143,
+    "awake_min": 0,
+    "body_battery_change": 22,
+    "resting_hr": 51,
+    "avg_overnight_hrv": 42.0,
+    "sleep_score": 43
   },
   "hrv": {
-    "weekly_avg": 63,
-    "last_night_avg": 58,
-    "last_night_5min_high": 114,
+    "weekly_avg": 58,
+    "last_night_avg": 42,
+    "last_night_5min_high": 71,
     "baseline_low": 52,
     "baseline_high": 70,
     "status": "BALANCED",
-    "feedback": "HRV_BALANCED_6"
+    "feedback": "HRV_BALANCED_3"
   },
   "strength": [
     {
