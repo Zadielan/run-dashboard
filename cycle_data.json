@@ -1589,5 +1589,14 @@
     "nutrition_notes": null,
     "hrv": null,
     "sleep_hours": 7.7
+  },
+  {
+    "date": "2027-01-02",
+    "cycle_day": 13,
+    "cycle_phase": "卵泡期",
+    "is_period_start": false,
+    "nutrition_notes": null,
+    "hrv": 96,
+    "sleep_hours": 7.2
   }
 ]
